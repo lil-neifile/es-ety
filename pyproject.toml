@@ -1,0 +1,23 @@
+[project]
+name = "es-ety"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lili", email = "lilischreiner3@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "azure-ai-projects>=2.11.0",
+    "azure-identity>=1.27.0",
+    "dotenv>=0.9.9",
+    "openai>=3.60.0",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+es-ety = "es_ety:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
