@@ -26,3 +26,9 @@ wheels/
 
 # Streamlit local secrets
 .streamlit/secrets.toml
+
+# Claude Code
+CLAUDE.md
+
+# Chat logs
+chat_log.csv
